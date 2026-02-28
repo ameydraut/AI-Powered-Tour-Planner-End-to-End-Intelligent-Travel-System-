@@ -1,0 +1,95 @@
+/* RESET ROOT */
+#root {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  text-align: unset;
+}
+
+/* Remove Vite default body margin */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== AUTH PAGE ===== */
+
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f172a;
+}
+
+.auth-card {
+  background: #1e293b;
+  padding: 40px;
+  border-radius: 12px;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+}
+
+.auth-card h2 {
+  text-align: center;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.auth-card input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #334155;
+  color: white;
+  outline: none;
+}
+
+.auth-card button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.auth-card button:hover {
+  background: #2563eb;
+}
+
+.divider {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.google-btn {
+  background: #ef4444 !important;
+}
+
+.google-btn:hover {
+  background: #dc2626 !important;
+}
+
+.switch-text {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.switch-text span {
+  color: #3b82f6;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.switch-text span:hover {
+  text-decoration: underline;
+}
