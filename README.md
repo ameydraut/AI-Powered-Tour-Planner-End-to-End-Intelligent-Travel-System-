@@ -239,9 +239,9 @@ Cloud-native architecture
 
 Event-driven workflows
 
-🎥 Demo
-
-Project demo video included in repository / Linked in profile.
+## 🎥 Demo Video  
+Watch the full system demonstration here:  
+https://youtu.be/62OKLgoclTY
 
 👨‍💻 Author
 
