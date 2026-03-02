@@ -3,7 +3,7 @@ import { getAuth } from "firebase/auth"
 import { getFirestore } from "firebase/firestore"
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDrQxkKXP36k5x9wZVVSYPf0UUvsbbdxJg",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: "touri-ai.firebaseapp.com",
   projectId: "touri-ai",
   storageBucket: "touri-ai.firebasestorage.app",
